@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aroma Coffee House - Premium Coffee Experience with Modern Luxury">
+    <title>Aroma Coffee House - Luxury Coffee Experience</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container navbar-content">
+            <div class="logo">
+                <span class="logo-icon">☕</span>
+                <span class="logo-text">Aroma</span>
+            </div>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-slider">
+            <div class="hero-slide active">
+                <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=1920&h=1080&fit=crop"
+                    alt="Coffee Shop Interior" class="hero-image">
+                <div class="hero-overlay"></div>
+                <div class="hero-content container">
+                    <h1 class="hero-title">Crafted with Passion</h1>
+                    <p class="hero-subtitle">Experience the finest coffee</p>
+                    <div class="hero-buttons">
+                        <a href="#menu" class="btn btn-primary">Explore Menu</a>
+                        <button class="btn btn-secondary hero-order-btn">Order Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-slide">
+                <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=1920&h=1080&fit=crop"
+                    alt="Fresh Coffee" class="hero-image">
+                <div class="hero-overlay"></div>
+                <div class="hero-content container">
+                    <h1 class="hero-title">Fresh Every Morning</h1>
+                    <p class="hero-subtitle">Roasted to perfection</p>
+                    <div class="hero-buttons">
+                        <a href="#menu" class="btn btn-primary">Explore Menu</a>
+                        <button class="btn btn-secondary hero-order-btn">Order Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-slide">
+                <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=1920&h=1080&fit=crop"
+                    alt="Coffee Cup" class="hero-image">
+                <div class="hero-overlay"></div>
+                <div class="hero-content container">
+                    <h1 class="hero-title">Your Daily Escape</h1>
+                    <p class="hero-subtitle">Where every sip tells a story</p>
+                    <div class="hero-buttons">
+                        <a href="#menu" class="btn btn-primary">Explore Menu</a>
+                        <button class="btn btn-secondary hero-order-btn">Order Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="slide-indicators">
+            <button class="indicator active" data-slide="0"></button>
+            <button class="indicator" data-slide="1"></button>
+            <button class="indicator" data-slide="2"></button>
+        </div>
+
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-arrow">↓</div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image fade-in">
+                    <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=800&h=600&fit=crop"
+                        alt="Coffee Beans">
+                    <div class="image-overlay"></div>
+                </div>
+
+                <div class="about-text fade-in">
+                    <h2>Our Story</h2>
+                    <p class="about-intro">
+                        Since 2010, we've been crafting exceptional coffee experiences
+                        that bring people together.
+                    </p>
+                    <p>
+                        At Aroma Coffee House, we believe that great coffee is more than just a beverage—it's
+                        an art form. Our expert baristas carefully select and roast the finest beans from around
+                        the world, ensuring every cup tells a unique story.
+                    </p>
+                    <p>
+                        From the rich highlands of Ethiopia to the lush mountains of Colombia, we source our
+                        beans directly from sustainable farms, supporting local communities and preserving
+                        traditional coffee-growing methods.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <h3>15+</h3>
+                            <p>Years Experience</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>50K+</h3>
+                            <p>Happy Customers</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>100%</h3>
+                            <p>Organic Beans</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <div class="menu-header fade-in">
+                <h2>Our Menu</h2>
+                <p class="menu-subtitle">Handcrafted beverages made with love</p>
+            </div>
+
+            <div class="menu-filters fade-in">
+                <button class="filter-btn active" data-category="all">All</button>
+                <button class="filter-btn" data-category="hot">Hot Coffee</button>
+                <button class="filter-btn" data-category="cold">Cold Coffee</button>
+                <button class="filter-btn" data-category="specialty">Specialty</button>
+            </div>
+
+            <div class="menu-grid" id="menuGrid">
+                <!-- Menu items will be dynamically inserted here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="gallery-header fade-in">
+                <h2>Gallery</h2>
+                <p class="gallery-subtitle">A glimpse into our coffee world</p>
+            </div>
+
+            <div class="gallery-slider">
+                <button class="slider-btn prev" id="galleryPrev">‹</button>
+
+                <div class="gallery-main" id="galleryMain">
+                    <!-- Gallery slides will be dynamically inserted here -->
+                </div>
+
+                <button class="slider-btn next" id="galleryNext">›</button>
+            </div>
+
+            <div class="gallery-thumbnails" id="galleryThumbnails">
+                <!-- Thumbnails will be dynamically inserted here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-header fade-in">
+                <h2>Visit Us</h2>
+                <p class="contact-subtitle">We'd love to serve you</p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info fade-in">
+                    <div class="info-card">
+                        <div class="info-icon">📍</div>
+                        <h3>Location</h3>
+                        <p>123 Coffee Street<br>Colombo, Sri Lanka</p>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">⏰</div>
+                        <h3>Hours</h3>
+                        <p>Mon - Fri: 7:00 AM - 8:00 PM<br>Sat - Sun: 8:00 AM - 9:00 PM</p>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">📞</div>
+                        <h3>Contact</h3>
+                        <p>+94 70 405 6379<br>hello@aromacoffee.lk</p>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="#" class="social-icon">📘</a>
+                        <a href="#" class="social-icon">📷</a>
+                        <a href="#" class="social-icon">🐦</a>
+                    </div>
+                </div>
+
+                <form class="contact-form fade-in" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required placeholder="Your name">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required placeholder="your@email.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" required rows="5"
+                            placeholder="Tell us what's on your mind..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <span class="logo-icon">☕</span>
+                        <span class="logo-text">Aroma</span>
+                    </div>
+                    <p class="footer-tagline">
+                        Crafting exceptional coffee experiences since 2010
+                    </p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul class="footer-info">
+                        <li>📍 123 Coffee Street, Colombo</li>
+                        <li>📞 +94 70 405 6379</li>
+                        <li>✉️ hello@aromacoffee.lk</li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Opening Hours</h4>
+                    <ul class="footer-info">
+                        <li>Mon - Fri: 7:00 AM - 8:00 PM</li>
+                        <li>Sat - Sun: 8:00 AM - 9:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Aroma Coffee House. All rights reserved.</p>
+                <p class="footer-credit">Made with ❤️ and ☕</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Order Modal -->
+    <div class="order-modal" id="orderModal">
+        <div class="order-modal-content">
+            <div class="order-modal-header">
+                <h2>Place Your Order</h2>
+                <p>We'll prepare your perfect coffee</p>
+                <button class="modal-close" id="modalClose">×</button>
+            </div>
+
+            <form class="order-form" id="orderForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="customerName">Name <span class="required">*</span></label>
+                        <input type="text" id="customerName" name="customerName" required placeholder="Your name">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="customerPhone">Phone <span class="required">*</span></label>
+                        <input type="tel" id="customerPhone" name="customerPhone" required
+                            placeholder="Your phone number">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="customerAddress">Delivery Address <span class="required">*</span></label>
+                    <input type="text" id="customerAddress" name="customerAddress" required
+                        placeholder="Street address">
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="orderItem">Select Item <span class="required">*</span></label>
+                        <select id="orderItem" name="orderItem" required>
+                            <option value="">Choose your coffee</option>
+                            <option value="Espresso" data-price="3.50">Espresso - $3.50</option>
+                            <option value="Cappuccino" data-price="4.50">Cappuccino - $4.50</option>
+                            <option value="Latte" data-price="4.75">Latte - $4.75</option>
+                            <option value="Cold Brew" data-price="5.00">Cold Brew - $5.00</option>
+                            <option value="Iced Latte" data-price="5.25">Iced Latte - $5.25</option>
+                            <option value="Mocha" data-price="5.50">Mocha - $5.50</option>
+                            <option value="Caramel Macchiato" data-price="5.75">Caramel Macchiato - $5.75</option>
+                            <option value="Affogato" data-price="6.00">Affogato - $6.00</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="orderQuantity">Quantity <span class="required">*</span></label>
+                        <div class="quantity-control">
+                            <button type="button" class="quantity-btn" id="decreaseQty">−</button>
+                            <input type="number" id="orderQuantity" name="orderQuantity" class="quantity-input"
+                                value="1" min="1" max="10" required>
+                            <button type="button" class="quantity-btn" id="increaseQty">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="specialInstructions">Special Instructions</label>
+                    <textarea id="specialInstructions" name="specialInstructions"
+                        placeholder="Any special requests? (e.g., extra hot, less sugar)"></textarea>
+                </div>
+
+                <div class="order-summary">
+                    <h3>Order Summary</h3>
+                    <div class="summary-row">
+                        <span>Item:</span>
+                        <span id="summaryItem">-</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Quantity:</span>
+                        <span id="summaryQuantity">1</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Price per item:</span>
+                        <span id="summaryPrice">$0.00</span>
+                    </div>
+                    <div class="summary-row total">
+                        <span>Total:</span>
+                        <span class="amount" id="summaryTotal">$0.00</span>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Confirm Order</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
